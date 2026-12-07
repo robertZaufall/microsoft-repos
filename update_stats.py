@@ -711,6 +711,8 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "nvx": "security-identity",
         # Evidence 2026-10-16: WinDbg debugger sample extensions/scripts (sibling WinDbg → developer-tools); revived after push-aged gap
         "windbg-samples": "developer-tools",
+        # Evidence 2026-12-07: AgentOpt-series coding-agent harness (topics agent-harness/ai-agents/llm-agents, arXiv 2612.02442; siblings SkillOpt → ai-data); "terminal"/"cli" topics and WSL2 install notes pulled it into windows-desktop
+        "freehand": "ai-data",
     }
     clusters_by_key = {cluster.key: cluster for cluster in CLUSTERS}
     name_override = name_overrides.get(repo["name"].lower())

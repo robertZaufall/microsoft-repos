@@ -403279,13 +403279,13 @@
           "stars": 4464
         },
         "microsoft/AI-For-Beginners": {
-          "forks": 14008,
+          "forks": 14010,
           "pushed_at": "2026-12-03T03:05:33Z",
-          "stars": 71637
+          "stars": 71644
         },
         "microsoft/AIOpsLab": {
           "forks": 186,
-          "pushed_at": "2026-11-14T04:36:17Z",
+          "pushed_at": "2026-12-07T10:30:50Z",
           "stars": 1044
         },
         "microsoft/AL": {
@@ -403295,7 +403295,7 @@
         },
         "microsoft/AL-Go": {
           "forks": 211,
-          "pushed_at": "2026-12-04T08:56:36Z",
+          "pushed_at": "2026-12-07T09:35:37Z",
           "stars": 517
         },
         "microsoft/APSI": {
@@ -403306,7 +403306,7 @@
         "microsoft/ARI": {
           "forks": 545,
           "pushed_at": "2026-11-23T13:53:47Z",
-          "stars": 1757
+          "stars": 1756
         },
         "microsoft/AZD-for-beginners": {
           "forks": 86,
@@ -403330,7 +403330,7 @@
         },
         "microsoft/Agensh": {
           "forks": 124,
-          "pushed_at": "2026-12-03T08:41:27Z",
+          "pushed_at": "2026-12-07T10:17:03Z",
           "stars": 1005
         },
         "microsoft/Agents": {
@@ -403344,9 +403344,9 @@
           "stars": 219
         },
         "microsoft/AirSim": {
-          "forks": 4932,
+          "forks": 4933,
           "pushed_at": "2026-09-15T16:17:06Z",
-          "stars": 18662
+          "stars": 18663
         },
         "microsoft/Application-Insights-Workbooks": {
           "forks": 513,
@@ -403399,8 +403399,8 @@
           "stars": 237
         },
         "microsoft/BCApps": {
-          "forks": 528,
-          "pushed_at": "2026-12-07T06:20:06Z",
+          "forks": 529,
+          "pushed_at": "2026-12-07T12:08:28Z",
           "stars": 735
         },
         "microsoft/BCQuality": {
@@ -403436,7 +403436,7 @@
         "microsoft/BuildXL": {
           "forks": 170,
           "pushed_at": "2026-12-05T01:22:32Z",
-          "stars": 1031
+          "stars": 1032
         },
         "microsoft/Building-AI-Agents-From-Zero-To-Production": {
           "forks": 74,
@@ -403461,7 +403461,7 @@
         "microsoft/CUAWright": {
           "forks": 392,
           "pushed_at": "2026-10-27T03:03:47Z",
-          "stars": 6118
+          "stars": 6119
         },
         "microsoft/Cognitive-Samples-VideoFrameAnalysis": {
           "forks": 246,
@@ -403490,7 +403490,7 @@
         },
         "microsoft/CsWinRT": {
           "forks": 139,
-          "pushed_at": "2026-12-06T07:30:06Z",
+          "pushed_at": "2026-12-07T08:37:29Z",
           "stars": 673
         },
         "microsoft/CyberBattleSim": {
@@ -403526,7 +403526,7 @@
         "microsoft/Data-Science-For-Beginners": {
           "forks": 7710,
           "pushed_at": "2026-10-21T03:27:14Z",
-          "stars": 38275
+          "stars": 38277
         },
         "microsoft/Dataverse-skills": {
           "forks": 69,
@@ -403571,7 +403571,7 @@
         "microsoft/DirectX-Headers": {
           "forks": 209,
           "pushed_at": "2026-12-03T14:40:23Z",
-          "stars": 754
+          "stars": 755
         },
         "microsoft/DirectX-Specs": {
           "forks": 190,
@@ -403609,8 +403609,8 @@
           "stars": 2196
         },
         "microsoft/DiskANN": {
-          "forks": 479,
-          "pushed_at": "2026-12-05T02:00:47Z",
+          "forks": 480,
+          "pushed_at": "2026-12-07T07:42:14Z",
           "stars": 1981
         },
         "microsoft/DurableFunctionsMonitor": {
@@ -403619,9 +403619,9 @@
           "stars": 290
         },
         "microsoft/Dynamics-365-FastTrack-Implementation-Assets": {
-          "forks": 310,
+          "forks": 311,
           "pushed_at": "2026-12-04T10:04:22Z",
-          "stars": 516
+          "stars": 517
         },
         "microsoft/EventLogExpert": {
           "forks": 60,
@@ -403644,13 +403644,13 @@
           "stars": 535
         },
         "microsoft/FLAML": {
-          "forks": 591,
+          "forks": 592,
           "pushed_at": "2026-12-07T03:07:49Z",
-          "stars": 4428
+          "stars": 4430
         },
         "microsoft/FastTrack": {
           "forks": 131,
-          "pushed_at": "2026-12-06T06:03:38Z",
+          "pushed_at": "2026-12-07T07:08:55Z",
           "stars": 235
         },
         "microsoft/FeatureManagement-Dotnet": {
@@ -403665,7 +403665,7 @@
         },
         "microsoft/FluidExamples": {
           "forks": 103,
-          "pushed_at": "2026-12-04T22:29:13Z",
+          "pushed_at": "2026-12-07T07:49:04Z",
           "stars": 281
         },
         "microsoft/FluidFramework": {
@@ -403674,9 +403674,9 @@
           "stars": 4956
         },
         "microsoft/FreeHand": {
-          "forks": 284,
-          "pushed_at": "2026-12-06T20:22:24Z",
-          "stars": 3935
+          "forks": 314,
+          "pushed_at": "2026-12-07T12:07:37Z",
+          "stars": 4435
         },
         "microsoft/GDK": {
           "forks": 153,
@@ -403694,9 +403694,9 @@
           "stars": 424
         },
         "microsoft/Generative-AI-for-beginners-dotnet": {
-          "forks": 2308,
+          "forks": 2310,
           "pushed_at": "2026-12-07T03:31:43Z",
-          "stars": 3290
+          "stars": 3291
         },
         "microsoft/Generative-AI-for-beginners-java": {
           "forks": 487,
@@ -403705,13 +403705,13 @@
         },
         "microsoft/GitHub-Copilot-for-Azure": {
           "forks": 242,
-          "pushed_at": "2026-12-07T05:47:52Z",
-          "stars": 270
+          "pushed_at": "2026-12-07T07:39:59Z",
+          "stars": 271
         },
         "microsoft/GlobalMLBuildingFootprints": {
           "forks": 290,
           "pushed_at": "2026-11-18T15:55:02Z",
-          "stars": 2003
+          "stars": 2004
         },
         "microsoft/Graphormer": {
           "forks": 377,
@@ -403734,9 +403734,9 @@
           "stars": 696
         },
         "microsoft/LLMLingua": {
-          "forks": 467,
+          "forks": 466,
           "pushed_at": "2026-11-30T16:45:51Z",
-          "stars": 6970
+          "stars": 6972
         },
         "microsoft/LangChain4j-for-Beginners": {
           "forks": 207,
@@ -403750,7 +403750,7 @@
         },
         "microsoft/MHA": {
           "forks": 68,
-          "pushed_at": "2026-12-04T22:52:37Z",
+          "pushed_at": "2026-12-07T09:49:00Z",
           "stars": 389
         },
         "microsoft/MIDI": {
@@ -403769,14 +403769,14 @@
           "stars": 430
         },
         "microsoft/MInference": {
-          "forks": 86,
+          "forks": 85,
           "pushed_at": "2026-11-24T00:44:48Z",
           "stars": 1230
         },
         "microsoft/ML-For-Beginners": {
-          "forks": 23026,
+          "forks": 23028,
           "pushed_at": "2026-12-06T18:24:08Z",
-          "stars": 92662
+          "stars": 92660
         },
         "microsoft/MM-REACT": {
           "forks": 67,
@@ -403806,7 +403806,7 @@
         "microsoft/Mage": {
           "forks": 186,
           "pushed_at": "2026-11-02T16:02:14Z",
-          "stars": 1812
+          "stars": 1813
         },
         "microsoft/MarS": {
           "forks": 205,
@@ -403816,7 +403816,7 @@
         "microsoft/Mastering-GitHub-Copilot-for-Paired-Programming": {
           "forks": 1782,
           "pushed_at": "2026-09-16T00:36:58Z",
-          "stars": 8204
+          "stars": 8205
         },
         "microsoft/MicroHack": {
           "forks": 248,
@@ -403856,7 +403856,7 @@
         "microsoft/MoGe": {
           "forks": 258,
           "pushed_at": "2026-11-14T03:12:56Z",
-          "stars": 3203
+          "stars": 3204
         },
         "microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator": {
           "forks": 879,
@@ -403876,12 +403876,12 @@
         "microsoft/OmniParser": {
           "forks": 2242,
           "pushed_at": "2026-11-25T00:07:51Z",
-          "stars": 25668
+          "stars": 25672
         },
         "microsoft/Ontology-Playground": {
           "forks": 414,
           "pushed_at": "2026-11-17T14:06:15Z",
-          "stars": 3148
+          "stars": 3150
         },
         "microsoft/OpenAIWorkshop": {
           "forks": 454,
@@ -403894,7 +403894,7 @@
           "stars": 1614
         },
         "microsoft/OpenAPI.NET.OData": {
-          "forks": 73,
+          "forks": 74,
           "pushed_at": "2026-11-25T18:32:47Z",
           "stars": 240
         },
@@ -403915,7 +403915,7 @@
         },
         "microsoft/Oryx": {
           "forks": 200,
-          "pushed_at": "2026-12-06T23:39:26Z",
+          "pushed_at": "2026-12-07T10:39:08Z",
           "stars": 884
         },
         "microsoft/P.808": {
@@ -403955,7 +403955,7 @@
         },
         "microsoft/Power-CAT-Copilot-Studio-Kit": {
           "forks": 113,
-          "pushed_at": "2026-12-06T10:15:38Z",
+          "pushed_at": "2026-12-07T11:10:29Z",
           "stars": 491
         },
         "microsoft/Power-Fx": {
@@ -404004,9 +404004,9 @@
           "stars": 628
         },
         "microsoft/PowerToys": {
-          "forks": 8780,
-          "pushed_at": "2026-12-07T06:15:54Z",
-          "stars": 141864
+          "forks": 8782,
+          "pushed_at": "2026-12-07T11:00:34Z",
+          "stars": 141878
         },
         "microsoft/ProcDump-Linux": {
           "forks": 325,
@@ -404016,21 +404016,21 @@
         "microsoft/ProcMon-Linux": {
           "forks": 301,
           "pushed_at": "2026-11-09T18:36:27Z",
-          "stars": 4780
+          "stars": 4781
         },
         "microsoft/Procexp-Mac": {
           "forks": 35,
           "pushed_at": "2026-11-23T22:43:14Z",
-          "stars": 1094
+          "stars": 1095
         },
         "microsoft/PyRIT": {
-          "forks": 1195,
-          "pushed_at": "2026-12-07T06:19:23Z",
+          "forks": 1196,
+          "pushed_at": "2026-12-07T09:16:25Z",
           "stars": 5293
         },
         "microsoft/Qcodes": {
           "forks": 371,
-          "pushed_at": "2026-12-07T04:44:01Z",
+          "pushed_at": "2026-12-07T10:58:36Z",
           "stars": 472
         },
         "microsoft/RAMPART": {
@@ -404041,7 +404041,7 @@
         "microsoft/RD-Agent": {
           "forks": 2097,
           "pushed_at": "2026-10-21T16:01:22Z",
-          "stars": 15651
+          "stars": 15653
         },
         "microsoft/RIFT": {
           "forks": 29,
@@ -404050,8 +404050,8 @@
         },
         "microsoft/RPG-ZeroRepo": {
           "forks": 47,
-          "pushed_at": "2026-11-19T22:52:31Z",
-          "stars": 557
+          "pushed_at": "2026-12-07T06:25:42Z",
+          "stars": 558
         },
         "microsoft/RecursiveExtractor": {
           "forks": 36,
@@ -404069,22 +404069,22 @@
           "stars": 515
         },
         "microsoft/ResearchStudio": {
-          "forks": 236,
+          "forks": 237,
           "pushed_at": "2026-12-05T00:50:27Z",
-          "stars": 3940
+          "stars": 3945
         },
         "microsoft/Resource2Skill": {
           "forks": 68,
           "pushed_at": "2026-12-02T18:59:11Z",
-          "stars": 597
+          "stars": 600
         },
         "microsoft/RulesEngine": {
           "forks": 619,
           "pushed_at": "2026-12-05T13:55:03Z",
-          "stars": 4375
+          "stars": 4376
         },
         "microsoft/RustTraining": {
-          "forks": 1179,
+          "forks": 1178,
           "pushed_at": "2026-12-01T05:51:28Z",
           "stars": 15101
         },
@@ -404095,23 +404095,23 @@
         },
         "microsoft/SPTAG": {
           "forks": 626,
-          "pushed_at": "2026-12-04T16:29:17Z",
+          "pushed_at": "2026-12-07T10:45:29Z",
           "stars": 5025
         },
         "microsoft/STL": {
           "forks": 1654,
-          "pushed_at": "2026-12-06T07:06:31Z",
+          "pushed_at": "2026-12-07T07:09:17Z",
           "stars": 11195
         },
         "microsoft/SWE-bench-Live": {
           "forks": 38,
           "pushed_at": "2026-11-24T20:37:44Z",
-          "stars": 266
+          "stars": 268
         },
         "microsoft/SandDance": {
           "forks": 580,
           "pushed_at": "2026-12-05T22:02:55Z",
-          "stars": 7165
+          "stars": 7166
         },
         "microsoft/SeerAttention": {
           "forks": 23,
@@ -404119,19 +404119,19 @@
           "stars": 224
         },
         "microsoft/Sico": {
-          "forks": 44,
-          "pushed_at": "2026-12-07T03:44:28Z",
-          "stars": 297
+          "forks": 45,
+          "pushed_at": "2026-12-07T09:51:40Z",
+          "stars": 301
         },
         "microsoft/SkillLens": {
           "forks": 26,
           "pushed_at": "2026-12-02T18:59:13Z",
-          "stars": 208
+          "stars": 210
         },
         "microsoft/SkillOpt": {
-          "forks": 1875,
+          "forks": 1876,
           "pushed_at": "2026-12-02T18:58:58Z",
-          "stars": 19692
+          "stars": 19707
         },
         "microsoft/Spartan": {
           "forks": 155,
@@ -404166,7 +404166,7 @@
         "microsoft/Sysmon-Linux": {
           "forks": 228,
           "pushed_at": "2026-11-16T17:09:09Z",
-          "stars": 2197
+          "stars": 2199
         },
         "microsoft/T-MAC": {
           "forks": 94,
@@ -404176,7 +404176,7 @@
         "microsoft/TRELLIS": {
           "forks": 1450,
           "pushed_at": "2026-10-27T05:03:08Z",
-          "stars": 14489
+          "stars": 14494
         },
         "microsoft/TemplateStudio": {
           "forks": 470,
@@ -404196,12 +404196,12 @@
         "microsoft/TinyTroupe": {
           "forks": 697,
           "pushed_at": "2026-11-06T21:51:04Z",
-          "stars": 7745
+          "stars": 7746
         },
         "microsoft/TokenEconomizer": {
           "forks": 610,
           "pushed_at": "2026-12-01T06:30:32Z",
-          "stars": 8438
+          "stars": 8444
         },
         "microsoft/Tokenizer": {
           "forks": 38,
@@ -404225,7 +404225,7 @@
         },
         "microsoft/TypeAgent": {
           "forks": 117,
-          "pushed_at": "2026-12-06T09:47:44Z",
+          "pushed_at": "2026-12-07T09:47:02Z",
           "stars": 755
         },
         "microsoft/TypeChat": {
@@ -404236,7 +404236,7 @@
         "microsoft/TypeScript": {
           "forks": 14533,
           "pushed_at": "2026-12-07T00:53:12Z",
-          "stars": 112015
+          "stars": 112019
         },
         "microsoft/TypeScript-DOM-lib-generator": {
           "forks": 481,
@@ -404261,7 +404261,7 @@
         "microsoft/UFO": {
           "forks": 1100,
           "pushed_at": "2026-10-30T21:40:57Z",
-          "stars": 10269
+          "stars": 10271
         },
         "microsoft/VFSForGit": {
           "forks": 475,
@@ -404279,9 +404279,9 @@
           "stars": 300
         },
         "microsoft/VibeVoice": {
-          "forks": 6521,
+          "forks": 6519,
           "pushed_at": "2026-10-08T05:29:29Z",
-          "stars": 57723
+          "stars": 57728
         },
         "microsoft/WPF-Samples": {
           "forks": 3275,
@@ -404290,8 +404290,8 @@
         },
         "microsoft/WSL": {
           "forks": 1912,
-          "pushed_at": "2026-12-07T05:29:18Z",
-          "stars": 34568
+          "pushed_at": "2026-12-07T08:41:09Z",
+          "stars": 34566
         },
         "microsoft/WSL2-Linux-Kernel": {
           "forks": 1468,
@@ -404299,14 +404299,14 @@
           "stars": 10628
         },
         "microsoft/Web-Dev-For-Beginners": {
-          "forks": 16217,
-          "pushed_at": "2026-12-07T03:54:24Z",
-          "stars": 97258
+          "forks": 16218,
+          "pushed_at": "2026-12-07T07:10:05Z",
+          "stars": 97260
         },
         "microsoft/WhatTheHack": {
           "forks": 882,
           "pushed_at": "2026-12-06T01:17:44Z",
-          "stars": 1913
+          "stars": 1912
         },
         "microsoft/WinDbg-Samples": {
           "forks": 140,
@@ -404315,7 +404315,7 @@
         },
         "microsoft/WinUI-Gallery": {
           "forks": 773,
-          "pushed_at": "2026-12-07T06:10:11Z",
+          "pushed_at": "2026-12-07T11:05:36Z",
           "stars": 3761
         },
         "microsoft/Windows-Camera": {
@@ -404329,7 +404329,7 @@
           "stars": 560
         },
         "microsoft/Windows-driver-samples": {
-          "forks": 5036,
+          "forks": 5037,
           "pushed_at": "2026-12-03T23:09:15Z",
           "stars": 7950
         },
@@ -404365,7 +404365,7 @@
         },
         "microsoft/XBOX-Godot-Sample": {
           "forks": 23,
-          "pushed_at": "2026-12-07T06:12:18Z",
+          "pushed_at": "2026-12-07T06:53:44Z",
           "stars": 248
         },
         "microsoft/XPretrain": {
@@ -404375,7 +404375,7 @@
         },
         "microsoft/XStudio": {
           "forks": 110,
-          "pushed_at": "2026-12-06T13:49:50Z",
+          "pushed_at": "2026-12-07T09:15:21Z",
           "stars": 1031
         },
         "microsoft/XamlBehaviors": {
@@ -404415,8 +404415,13 @@
         },
         "microsoft/agent-academy": {
           "forks": 223,
-          "pushed_at": "2026-12-06T04:00:19Z",
+          "pushed_at": "2026-12-07T10:10:48Z",
           "stars": 3802
+        },
+        "microsoft/agent-framework": {
+          "forks": 892,
+          "pushed_at": "2026-12-07T11:41:38Z",
+          "stars": 201
         },
         "microsoft/agent-framework-go": {
           "forks": 82,
@@ -404436,7 +404441,7 @@
         "microsoft/agent-lightning": {
           "forks": 1737,
           "pushed_at": "2026-11-26T06:47:45Z",
-          "stars": 19034
+          "stars": 19036
         },
         "microsoft/agenticai-design-patterns": {
           "forks": 134,
@@ -404449,9 +404454,9 @@
           "stars": 1134
         },
         "microsoft/ai-agents-for-beginners": {
-          "forks": 26864,
+          "forks": 26884,
           "pushed_at": "2026-12-05T20:29:01Z",
-          "stars": 82209
+          "stars": 82284
         },
         "microsoft/ai-dev-gallery": {
           "forks": 234,
@@ -404476,12 +404481,12 @@
         "microsoft/api-guidelines": {
           "forks": 2686,
           "pushed_at": "2026-10-30T20:17:50Z",
-          "stars": 23363
+          "stars": 23361
         },
         "microsoft/apm": {
-          "forks": 446,
-          "pushed_at": "2026-12-06T20:26:09Z",
-          "stars": 4528
+          "forks": 447,
+          "pushed_at": "2026-12-07T12:10:54Z",
+          "stars": 4529
         },
         "microsoft/archai": {
           "forks": 99,
@@ -404495,8 +404500,8 @@
         },
         "microsoft/aspire": {
           "forks": 1059,
-          "pushed_at": "2026-12-07T06:14:34Z",
-          "stars": 6477
+          "pushed_at": "2026-12-07T12:07:03Z",
+          "stars": 6478
         },
         "microsoft/aspire-samples": {
           "forks": 350,
@@ -404505,7 +404510,7 @@
         },
         "microsoft/aspire.dev": {
           "forks": 102,
-          "pushed_at": "2026-12-07T05:13:40Z",
+          "pushed_at": "2026-12-07T09:15:38Z",
           "stars": 212
         },
         "microsoft/aurora": {
@@ -404555,7 +404560,7 @@
         },
         "microsoft/azure-pipelines-agent": {
           "forks": 938,
-          "pushed_at": "2026-12-07T05:50:34Z",
+          "pushed_at": "2026-12-07T09:12:16Z",
           "stars": 1929
         },
         "microsoft/azure-pipelines-extensions": {
@@ -404565,13 +404570,13 @@
         },
         "microsoft/azure-pipelines-task-lib": {
           "forks": 282,
-          "pushed_at": "2026-12-07T00:52:09Z",
+          "pushed_at": "2026-12-07T08:01:55Z",
           "stars": 458
         },
         "microsoft/azure-pipelines-tasks": {
           "forks": 2698,
-          "pushed_at": "2026-12-07T05:59:06Z",
-          "stars": 3660
+          "pushed_at": "2026-12-07T10:31:40Z",
+          "stars": 3661
         },
         "microsoft/azure-pipelines-yaml": {
           "forks": 959,
@@ -404580,8 +404585,8 @@
         },
         "microsoft/azure-skills": {
           "forks": 285,
-          "pushed_at": "2026-12-04T16:26:27Z",
-          "stars": 1696
+          "pushed_at": "2026-12-07T11:04:43Z",
+          "stars": 1698
         },
         "microsoft/azure-tools-for-java": {
           "forks": 188,
@@ -404595,7 +404600,7 @@
         },
         "microsoft/azurelinux": {
           "forks": 719,
-          "pushed_at": "2026-12-07T05:38:12Z",
+          "pushed_at": "2026-12-07T12:08:11Z",
           "stars": 5387
         },
         "microsoft/beachball": {
@@ -404615,8 +404620,8 @@
         },
         "microsoft/bioemu2": {
           "forks": 78,
-          "pushed_at": "2026-11-30T09:45:13Z",
-          "stars": 564
+          "pushed_at": "2026-12-07T09:44:50Z",
+          "stars": 565
         },
         "microsoft/bocpy": {
           "forks": 13,
@@ -404631,7 +404636,7 @@
         "microsoft/calculator": {
           "forks": 5837,
           "pushed_at": "2026-12-04T21:14:10Z",
-          "stars": 31102
+          "stars": 31104
         },
         "microsoft/causica": {
           "forks": 71,
@@ -404689,13 +404694,13 @@
           "stars": 682
         },
         "microsoft/copilot-sdk": {
-          "forks": 1554,
+          "forks": 1553,
           "pushed_at": "2026-12-06T07:01:11Z",
-          "stars": 10749
+          "stars": 10750
         },
         "microsoft/cordova-simulate": {
           "forks": 62,
-          "pushed_at": "2026-12-07T05:44:07Z",
+          "pushed_at": "2026-12-07T08:29:46Z",
           "stars": 216
         },
         "microsoft/coreutils": {
@@ -404706,7 +404711,7 @@
         "microsoft/coyote": {
           "forks": 97,
           "pushed_at": "2026-11-26T23:43:20Z",
-          "stars": 1614
+          "stars": 1615
         },
         "microsoft/cppgraphqlgen": {
           "forks": 58,
@@ -404731,7 +404736,7 @@
         "microsoft/data-formulator": {
           "forks": 1759,
           "pushed_at": "2026-12-06T06:04:41Z",
-          "stars": 17757
+          "stars": 17758
         },
         "microsoft/debug-adapter-protocol": {
           "forks": 176,
@@ -404740,7 +404745,7 @@
         },
         "microsoft/debug-gym": {
           "forks": 50,
-          "pushed_at": "2026-12-06T20:39:59Z",
+          "pushed_at": "2026-12-07T08:54:53Z",
           "stars": 309
         },
         "microsoft/debugpy": {
@@ -404800,13 +404805,13 @@
         },
         "microsoft/ebpf-for-windows": {
           "forks": 314,
-          "pushed_at": "2026-12-07T06:12:15Z",
+          "pushed_at": "2026-12-07T08:42:51Z",
           "stars": 3602
         },
         "microsoft/edgeai-for-beginners": {
           "forks": 496,
           "pushed_at": "2026-11-22T10:33:49Z",
-          "stars": 1940
+          "stars": 1944
         },
         "microsoft/edit": {
           "forks": 757,
@@ -404825,7 +404830,7 @@
         },
         "microsoft/fabric-cicd": {
           "forks": 196,
-          "pushed_at": "2026-12-06T14:56:02Z",
+          "pushed_at": "2026-12-07T11:42:10Z",
           "stars": 355
         },
         "microsoft/fabric-samples": {
@@ -404865,18 +404870,18 @@
         },
         "microsoft/finops-toolkit": {
           "forks": 274,
-          "pushed_at": "2026-12-05T13:20:46Z",
+          "pushed_at": "2026-12-07T09:25:34Z",
           "stars": 633
         },
         "microsoft/flint-chart": {
           "forks": 275,
           "pushed_at": "2026-12-07T04:17:20Z",
-          "stars": 4638
+          "stars": 4636
         },
         "microsoft/fluentui": {
           "forks": 2977,
           "pushed_at": "2026-12-07T03:54:25Z",
-          "stars": 20449
+          "stars": 20450
         },
         "microsoft/fluentui-android": {
           "forks": 131,
@@ -404890,7 +404895,7 @@
         },
         "microsoft/fluentui-blazor": {
           "forks": 501,
-          "pushed_at": "2026-12-06T13:31:56Z",
+          "pushed_at": "2026-12-07T11:41:42Z",
           "stars": 4865
         },
         "microsoft/fluentui-react-native": {
@@ -404915,8 +404920,8 @@
         },
         "microsoft/garnet": {
           "forks": 733,
-          "pushed_at": "2026-12-07T05:29:44Z",
-          "stars": 12112
+          "pushed_at": "2026-12-07T12:07:51Z",
+          "stars": 12113
         },
         "microsoft/gctoolkit": {
           "forks": 181,
@@ -404929,9 +404934,9 @@
           "stars": 369
         },
         "microsoft/generative-ai-for-beginners": {
-          "forks": 67552,
-          "pushed_at": "2026-12-07T06:01:17Z",
-          "stars": 124989
+          "forks": 67570,
+          "pushed_at": "2026-12-07T09:12:29Z",
+          "stars": 125000
         },
         "microsoft/generative-ai-with-javascript": {
           "forks": 871,
@@ -404964,9 +404969,9 @@
           "stars": 1091
         },
         "microsoft/graphrag": {
-          "forks": 3918,
-          "pushed_at": "2026-12-07T00:45:56Z",
-          "stars": 36932
+          "forks": 3919,
+          "pushed_at": "2026-12-07T07:49:32Z",
+          "stars": 36940
         },
         "microsoft/griffel": {
           "forks": 89,
@@ -404995,7 +405000,7 @@
         },
         "microsoft/hve-core": {
           "forks": 369,
-          "pushed_at": "2026-12-07T06:08:42Z",
+          "pushed_at": "2026-12-07T09:18:20Z",
           "stars": 1663
         },
         "microsoft/injectorppforrust": {
@@ -405006,7 +405011,7 @@
         "microsoft/inshellisense": {
           "forks": 271,
           "pushed_at": "2026-12-05T01:26:09Z",
-          "stars": 10809
+          "stars": 10810
         },
         "microsoft/intelligent-terminal": {
           "forks": 189,
@@ -405035,7 +405040,7 @@
         },
         "microsoft/kiota": {
           "forks": 354,
-          "pushed_at": "2026-12-06T19:36:36Z",
+          "pushed_at": "2026-12-07T08:34:24Z",
           "stars": 3856
         },
         "microsoft/krabsetw": {
@@ -405061,7 +405066,7 @@
         "microsoft/language-server-protocol": {
           "forks": 1031,
           "pushed_at": "2026-12-02T06:15:12Z",
-          "stars": 13108
+          "stars": 13109
         },
         "microsoft/libHttpClient": {
           "forks": 148,
@@ -405085,7 +405090,7 @@
         },
         "microsoft/low-latency-audio": {
           "forks": 22,
-          "pushed_at": "2026-12-04T06:33:07Z",
+          "pushed_at": "2026-12-07T09:44:11Z",
           "stars": 219
         },
         "microsoft/lsif-node": {
@@ -405104,13 +405109,13 @@
           "stars": 2052
         },
         "microsoft/markitdown": {
-          "forks": 15268,
+          "forks": 15275,
           "pushed_at": "2026-12-03T04:59:30Z",
-          "stars": 200147
+          "stars": 200192
         },
         "microsoft/mattergen": {
           "forks": 365,
-          "pushed_at": "2026-12-04T10:44:30Z",
+          "pushed_at": "2026-12-07T08:26:50Z",
           "stars": 1874
         },
         "microsoft/mattersim": {
@@ -405120,26 +405125,26 @@
         },
         "microsoft/mcp": {
           "forks": 694,
-          "pushed_at": "2026-12-07T02:47:45Z",
-          "stars": 3917
+          "pushed_at": "2026-12-07T08:33:46Z",
+          "stars": 3918
         },
         "microsoft/mcp-dotnet-samples": {
           "forks": 62,
-          "pushed_at": "2026-12-07T05:11:22Z",
+          "pushed_at": "2026-12-07T07:25:06Z",
           "stars": 204
         },
         "microsoft/mcp-for-beginners": {
-          "forks": 5725,
+          "forks": 5728,
           "pushed_at": "2026-12-07T03:05:39Z",
-          "stars": 17809
+          "stars": 17812
         },
         "microsoft/mcp-gateway": {
           "forks": 97,
           "pushed_at": "2026-12-01T08:00:14Z",
-          "stars": 932
+          "stars": 933
         },
         "microsoft/mdatp-xplat": {
-          "forks": 238,
+          "forks": 239,
           "pushed_at": "2026-11-10T11:17:29Z",
           "stars": 296
         },
@@ -405160,13 +405165,13 @@
         },
         "microsoft/microsoft-ui-reactor": {
           "forks": 77,
-          "pushed_at": "2026-12-07T00:22:10Z",
-          "stars": 967
+          "pushed_at": "2026-12-07T06:49:21Z",
+          "stars": 968
         },
         "microsoft/microsoft-ui-xaml": {
-          "forks": 982,
-          "pushed_at": "2026-12-07T06:13:01Z",
-          "stars": 8667
+          "forks": 983,
+          "pushed_at": "2026-12-07T11:07:53Z",
+          "stars": 8670
         },
         "microsoft/mimalloc": {
           "forks": 1233,
@@ -405194,14 +405199,14 @@
           "stars": 306
         },
         "microsoft/monaco-editor": {
-          "forks": 4184,
-          "pushed_at": "2026-12-06T14:34:34Z",
-          "stars": 47043
+          "forks": 4185,
+          "pushed_at": "2026-12-07T08:00:29Z",
+          "stars": 47045
         },
         "microsoft/mscclpp": {
           "forks": 120,
           "pushed_at": "2026-12-05T15:22:00Z",
-          "stars": 578
+          "stars": 579
         },
         "microsoft/msphpsql": {
           "forks": 388,
@@ -405225,12 +405230,12 @@
         },
         "microsoft/mssql-jdbc": {
           "forks": 481,
-          "pushed_at": "2026-12-07T05:51:39Z",
+          "pushed_at": "2026-12-07T11:53:30Z",
           "stars": 1139
         },
         "microsoft/mssql-python": {
           "forks": 67,
-          "pushed_at": "2026-12-07T06:07:05Z",
+          "pushed_at": "2026-12-07T12:06:17Z",
           "stars": 485
         },
         "microsoft/mstic": {
@@ -405261,7 +405266,7 @@
         "microsoft/multi-agent-marketplace": {
           "forks": 50,
           "pushed_at": "2026-12-05T15:32:30Z",
-          "stars": 201
+          "stars": 202
         },
         "microsoft/multi-agent-reference-architecture": {
           "forks": 66,
@@ -405276,11 +405281,11 @@
         "microsoft/mxc": {
           "forks": 188,
           "pushed_at": "2026-12-07T05:52:46Z",
-          "stars": 3245
+          "stars": 3248
         },
         "microsoft/navcontainerhelper": {
-          "forks": 273,
-          "pushed_at": "2026-12-04T09:11:18Z",
+          "forks": 272,
+          "pushed_at": "2026-12-07T11:21:15Z",
           "stars": 463
         },
         "microsoft/node-api-dotnet": {
@@ -405315,7 +405320,7 @@
         },
         "microsoft/nvx": {
           "forks": 71,
-          "pushed_at": "2026-12-05T06:05:22Z",
+          "pushed_at": "2026-12-07T11:19:06Z",
           "stars": 892
         },
         "microsoft/o365-moodle": {
@@ -405341,11 +405346,11 @@
         "microsoft/openvmm": {
           "forks": 289,
           "pushed_at": "2026-12-07T05:22:53Z",
-          "stars": 1989
+          "stars": 1990
         },
         "microsoft/oxidizer": {
           "forks": 35,
-          "pushed_at": "2026-12-05T19:59:18Z",
+          "pushed_at": "2026-12-07T11:50:02Z",
           "stars": 201
         },
         "microsoft/perfview": {
@@ -405361,22 +405366,22 @@
         "microsoft/pict": {
           "forks": 324,
           "pushed_at": "2026-10-14T17:54:27Z",
-          "stars": 1485
+          "stars": 1486
         },
         "microsoft/playwright": {
-          "forks": 7097,
-          "pushed_at": "2026-12-06T09:02:03Z",
-          "stars": 101980
+          "forks": 7103,
+          "pushed_at": "2026-12-07T10:06:59Z",
+          "stars": 101999
         },
         "microsoft/playwright-cli": {
-          "forks": 986,
-          "pushed_at": "2026-11-30T22:36:17Z",
-          "stars": 15685
+          "forks": 985,
+          "pushed_at": "2026-12-07T09:31:05Z",
+          "stars": 15687
         },
         "microsoft/playwright-dotnet": {
           "forks": 313,
-          "pushed_at": "2026-12-05T18:44:55Z",
-          "stars": 3037
+          "pushed_at": "2026-12-07T10:07:09Z",
+          "stars": 3038
         },
         "microsoft/playwright-java": {
           "forks": 312,
@@ -405384,9 +405389,9 @@
           "stars": 1576
         },
         "microsoft/playwright-mcp": {
-          "forks": 3549,
+          "forks": 3551,
           "pushed_at": "2026-12-01T22:33:59Z",
-          "stars": 40623
+          "stars": 40636
         },
         "microsoft/playwright-pytest": {
           "forks": 104,
@@ -405395,28 +405400,28 @@
         },
         "microsoft/playwright-python": {
           "forks": 1263,
-          "pushed_at": "2026-12-04T22:42:41Z",
-          "stars": 15160
+          "pushed_at": "2026-12-07T10:01:47Z",
+          "stars": 15161
         },
         "microsoft/playwright-vscode": {
           "forks": 122,
-          "pushed_at": "2026-12-06T19:28:57Z",
+          "pushed_at": "2026-12-07T10:11:45Z",
           "stars": 497
         },
         "microsoft/poml": {
           "forks": 255,
-          "pushed_at": "2026-12-06T14:48:36Z",
+          "pushed_at": "2026-12-07T09:31:11Z",
           "stars": 4968
         },
         "microsoft/power-platform-skills": {
           "forks": 246,
-          "pushed_at": "2026-12-07T06:10:43Z",
+          "pushed_at": "2026-12-07T06:59:17Z",
           "stars": 1215
         },
         "microsoft/powerbi-desktop-samples": {
           "forks": 1194,
           "pushed_at": "2026-12-01T05:41:53Z",
-          "stars": 2284
+          "stars": 2285
         },
         "microsoft/powerbi-modeling-mcp": {
           "forks": 246,
@@ -405440,7 +405445,7 @@
         },
         "microsoft/powerplatform-vscode": {
           "forks": 63,
-          "pushed_at": "2026-12-02T14:24:23Z",
+          "pushed_at": "2026-12-07T08:18:47Z",
           "stars": 281
         },
         "microsoft/profile-explorer": {
@@ -405450,7 +405455,7 @@
         },
         "microsoft/project-oagents": {
           "forks": 64,
-          "pushed_at": "2026-12-06T21:08:00Z",
+          "pushed_at": "2026-12-07T11:27:52Z",
           "stars": 313
         },
         "microsoft/promptflow": {
@@ -405510,13 +405515,13 @@
         },
         "microsoft/qdk": {
           "forks": 236,
-          "pushed_at": "2026-12-07T05:32:58Z",
+          "pushed_at": "2026-12-07T09:13:19Z",
           "stars": 1052
         },
         "microsoft/qlib": {
-          "forks": 8035,
+          "forks": 8036,
           "pushed_at": "2026-12-07T05:08:49Z",
-          "stars": 50902
+          "stars": 50909
         },
         "microsoft/quicksand": {
           "forks": 40,
@@ -405551,7 +405556,7 @@
         "microsoft/react-native-windows": {
           "forks": 1214,
           "pushed_at": "2026-12-07T05:42:57Z",
-          "stars": 17389
+          "stars": 17390
         },
         "microsoft/react-native-windows-samples": {
           "forks": 219,
@@ -405574,13 +405579,13 @@
           "stars": 992
         },
         "microsoft/responsible-ai-toolbox": {
-          "forks": 519,
+          "forks": 520,
           "pushed_at": "2026-12-05T06:35:26Z",
-          "stars": 1869
+          "stars": 1870
         },
         "microsoft/retina": {
           "forks": 315,
-          "pushed_at": "2026-12-04T22:34:09Z",
+          "pushed_at": "2026-12-07T11:48:23Z",
           "stars": 3194
         },
         "microsoft/rnx-kit": {
@@ -405599,7 +405604,7 @@
           "stars": 1309
         },
         "microsoft/rushstack": {
-          "forks": 737,
+          "forks": 736,
           "pushed_at": "2026-12-05T01:24:20Z",
           "stars": 6516
         },
@@ -405649,13 +405654,13 @@
           "stars": 306
         },
         "microsoft/semantic-kernel": {
-          "forks": 4909,
+          "forks": 4910,
           "pushed_at": "2026-12-04T20:16:11Z",
-          "stars": 28845
+          "stars": 28848
         },
         "microsoft/semantic-kernel-java": {
           "forks": 60,
-          "pushed_at": "2026-11-30T21:14:34Z",
+          "pushed_at": "2026-12-07T07:53:42Z",
           "stars": 279
         },
         "microsoft/semantic-kernel-starters": {
@@ -405694,13 +405699,13 @@
           "stars": 276
         },
         "microsoft/skill-recorder": {
-          "forks": 673,
+          "forks": 672,
           "pushed_at": "2026-11-25T11:44:37Z",
-          "stars": 5985
+          "stars": 5986
         },
         "microsoft/skills": {
           "forks": 386,
-          "pushed_at": "2026-12-04T15:35:06Z",
+          "pushed_at": "2026-12-07T11:04:25Z",
           "stars": 3319
         },
         "microsoft/skills-for-copilot-studio": {
@@ -405711,7 +405716,7 @@
         "microsoft/skills-for-fabric": {
           "forks": 422,
           "pushed_at": "2026-12-03T16:25:17Z",
-          "stars": 1415
+          "stars": 1416
         },
         "microsoft/slngen": {
           "forks": 95,
@@ -405746,7 +405751,7 @@
         "microsoft/sudo": {
           "forks": 183,
           "pushed_at": "2026-11-04T20:47:25Z",
-          "stars": 5865
+          "stars": 5866
         },
         "microsoft/superbenchmark": {
           "forks": 92,
@@ -405760,13 +405765,13 @@
         },
         "microsoft/teams-sdk": {
           "forks": 270,
-          "pushed_at": "2026-12-06T13:27:47Z",
+          "pushed_at": "2026-12-07T07:29:35Z",
           "stars": 743
         },
         "microsoft/terminal": {
-          "forks": 9770,
+          "forks": 9771,
           "pushed_at": "2026-12-05T03:23:50Z",
-          "stars": 105606
+          "stars": 105609
         },
         "microsoft/terraform-provider-azuredevops": {
           "forks": 322,
@@ -405775,7 +405780,7 @@
         },
         "microsoft/testfx": {
           "forks": 316,
-          "pushed_at": "2026-12-07T04:40:43Z",
+          "pushed_at": "2026-12-07T12:11:06Z",
           "stars": 1064
         },
         "microsoft/tfs-cli": {
@@ -405786,7 +405791,7 @@
         "microsoft/tgrep": {
           "forks": 147,
           "pushed_at": "2026-12-02T03:18:00Z",
-          "stars": 3551
+          "stars": 3552
         },
         "microsoft/thrifty": {
           "forks": 103,
@@ -405840,8 +405845,8 @@
         },
         "microsoft/typespec": {
           "forks": 443,
-          "pushed_at": "2026-12-07T04:04:40Z",
-          "stars": 5975
+          "pushed_at": "2026-12-07T08:39:05Z",
+          "stars": 5976
         },
         "microsoft/uf2": {
           "forks": 200,
@@ -405859,9 +405864,9 @@
           "stars": 407
         },
         "microsoft/vcpkg": {
-          "forks": 7846,
-          "pushed_at": "2026-12-07T03:54:00Z",
-          "stars": 27664
+          "forks": 7848,
+          "pushed_at": "2026-12-07T11:04:50Z",
+          "stars": 27666
         },
         "microsoft/vcpkg-tool": {
           "forks": 375,
@@ -405899,9 +405904,9 @@
           "stars": 1041
         },
         "microsoft/vscode": {
-          "forks": 43892,
-          "pushed_at": "2026-12-07T05:37:48Z",
-          "stars": 195766
+          "forks": 44168,
+          "pushed_at": "2026-12-07T12:09:57Z",
+          "stars": 195781
         },
         "microsoft/vscode-anycode": {
           "forks": 49,
@@ -405935,7 +405940,7 @@
         },
         "microsoft/vscode-cpptools": {
           "forks": 1744,
-          "pushed_at": "2026-12-05T07:13:59Z",
+          "pushed_at": "2026-12-07T07:12:39Z",
           "stars": 6193
         },
         "microsoft/vscode-css-languageservice": {
@@ -405954,9 +405959,9 @@
           "stars": 309
         },
         "microsoft/vscode-docs": {
-          "forks": 5833,
-          "pushed_at": "2026-12-06T22:51:03Z",
-          "stars": 6714
+          "forks": 5834,
+          "pushed_at": "2026-12-07T10:52:22Z",
+          "stars": 6716
         },
         "microsoft/vscode-dotnettools": {
           "forks": 61,
@@ -406035,7 +406040,7 @@
         },
         "microsoft/vscode-livepreview": {
           "forks": 124,
-          "pushed_at": "2026-12-05T22:46:28Z",
+          "pushed_at": "2026-12-07T11:11:29Z",
           "stars": 608
         },
         "microsoft/vscode-loc": {
@@ -406075,7 +406080,7 @@
         },
         "microsoft/vscode-pull-request-github": {
           "forks": 827,
-          "pushed_at": "2026-12-06T21:47:12Z",
+          "pushed_at": "2026-12-07T12:08:17Z",
           "stars": 2649
         },
         "microsoft/vscode-react-native": {
@@ -406130,7 +406135,7 @@
         },
         "microsoft/vscode-sublime-keybindings": {
           "forks": 130,
-          "pushed_at": "2026-12-05T15:18:37Z",
+          "pushed_at": "2026-12-07T07:58:32Z",
           "stars": 259
         },
         "microsoft/vscode-test": {
@@ -406150,11 +406155,11 @@
         },
         "microsoft/vscode-uri": {
           "forks": 37,
-          "pushed_at": "2026-12-05T16:54:46Z",
+          "pushed_at": "2026-12-07T09:48:07Z",
           "stars": 267
         },
         "microsoft/vscode-vsce": {
-          "forks": 266,
+          "forks": 265,
           "pushed_at": "2026-12-05T15:27:21Z",
           "stars": 1060
         },
@@ -406170,7 +406175,7 @@
         },
         "microsoft/vsmarketplace": {
           "forks": 44,
-          "pushed_at": "2026-12-06T02:17:51Z",
+          "pushed_at": "2026-12-07T11:05:29Z",
           "stars": 217
         },
         "microsoft/vssetup.powershell": {
@@ -406180,7 +406185,7 @@
         },
         "microsoft/vstest": {
           "forks": 364,
-          "pushed_at": "2026-12-07T05:02:14Z",
+          "pushed_at": "2026-12-07T11:01:57Z",
           "stars": 977
         },
         "microsoft/vsts-extension-retrospectives": {
@@ -406206,7 +406211,7 @@
         "microsoft/wil": {
           "forks": 312,
           "pushed_at": "2026-12-02T18:37:44Z",
-          "stars": 3005
+          "stars": 3007
         },
         "microsoft/win-dev-skills": {
           "forks": 45,
@@ -406220,7 +406225,7 @@
         },
         "microsoft/winappCli": {
           "forks": 111,
-          "pushed_at": "2026-12-07T03:54:06Z",
+          "pushed_at": "2026-12-07T11:40:38Z",
           "stars": 1408
         },
         "microsoft/windows-container-tools": {
@@ -406236,12 +406241,12 @@
         "microsoft/windows-rs": {
           "forks": 703,
           "pushed_at": "2026-12-07T02:25:51Z",
-          "stars": 12989
+          "stars": 12990
         },
         "microsoft/winget-cli": {
           "forks": 1834,
           "pushed_at": "2026-12-03T22:44:35Z",
-          "stars": 26677
+          "stars": 26679
         },
         "microsoft/winget-cli-restsource": {
           "forks": 85,
@@ -406254,8 +406259,8 @@
           "stars": 673
         },
         "microsoft/winget-pkgs": {
-          "forks": 14122,
-          "pushed_at": "2026-12-07T06:03:20Z",
+          "forks": 14144,
+          "pushed_at": "2026-12-07T12:06:19Z",
           "stars": 11419
         },
         "microsoft/work-iq": {
